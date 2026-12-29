@@ -1,0 +1,226 @@
+{
+  "title": "BARF AUR BAARISH: My Cold Classmate — Episode 1: Pehli Ghalatfehmi",
+  "series": "BARF AUR BAARISH",
+  "episode": 1,
+  "language": "Hindi / Hinglish",
+  "aspect_ratio": "16:9",
+  "resolution": [1280, 720],
+  "fps": 24,
+  "chapters": [
+    {"id": 1, "title": "CHAPTER 1", "subtitle": "SEEDHIYON PAR PEHLI TAKKAR", "start_scene": "s01"},
+    {"id": 2, "title": "CHAPTER 2", "subtitle": "EK CHHAT, DO DUSHMAN", "start_scene": "s05"},
+    {"id": 3, "title": "CHAPTER 3", "subtitle": "CHHATRI AUR BAARISH", "start_scene": "s08"},
+    {"id": 4, "title": "CHAPTER 4", "subtitle": "CHUPKE SE DEKHNA", "start_scene": "s12"},
+    {"id": 5, "title": "CHAPTER 5", "subtitle": "SHAAM KI SADAK AUR LAAL KAAN", "start_scene": "s15"},
+    {"id": 6, "title": "CHAPTER 6", "subtitle": "PEHLA IKRAAR", "start_scene": "s19"}
+  ],
+  "voices": {
+    "narrator": {"voice": "hm_omega", "lang": "hi", "speed": 0.94, "fx": "warm"},
+    "rohan":    {"voice": "hm_omega", "lang": "hi", "speed": 0.92, "fx": "rohan"},
+    "ananya":   {"voice": "hf_alpha", "lang": "hi", "speed": 0.98, "fx": "clean"},
+    "kavya":    {"voice": "hf_beta",  "lang": "hi", "speed": 1.04, "fx": "clean"},
+    "aunty":    {"voice": "hf_alpha", "lang": "hi", "speed": 0.91, "fx": "aunty"}
+  },
+  "scenes": [
+    {
+      "id": "s01", "chapter": 1, "camera": "zoom_in", "bgm": "piano",
+      "hud": {"badge": "SHIMLA HILLS", "sub": "AGE 17  •  NEW HOME", "color": "pink"},
+      "lines": [
+        {"speaker": "narrator", "tts": "सत्रह साल की उम्र में, अगर आपके पहले ही दिन स्कूल की सबसे मशहूर और ठंडे मिज़ाज वाली लड़की आपको चोर समझ ले... तो आप क्या कहेंगे?", "caption": "17 saal ki umra mein, agar pehle hi din school ki Ice Queen aapko ghalat samajh le... toh kya hoga?", "sfx": "chime", "pause_after": 0.7},
+        {"speaker": "narrator", "tts": "देहरादून की ठंडी सुबह थी। अपने पिता के पुराने दोस्त अंकल मेहता के घर, मैं अपना एक पुराना बैग और गिटार लेकर पहली बार पहुंचा था।", "caption": "Dehradun ki thandi subah thi. Pita ke dost Uncle Mehta ke ghar main apna guitar lekar pahuncha tha.", "pause_after": 0.6},
+        {"speaker": "narrator", "tts": "पिता के जाने के बाद बारहवीं की पढ़ाई के लिए यह शहर मेरे लिए बिल्कुल नया था। मुझे बस एक शांत कोना और थोड़ा वक्त चाहिए था।", "caption": "12th ki padhaai ke liye yeh shahar naya tha. Mujhe bas ek shaant kona chahiye tha.", "pause_after": 0.6},
+        {"speaker": "narrator", "tts": "लेकिन मुझे क्या पता था कि उस घर की लकड़ी की सीढ़ियों पर, मेरी ज़िंदगी का सबसे खूबसूरत तूफान मेरा इंतज़ार कर रहा था।", "caption": "Par mujhe kya pata tha ki un seedhiyon par meri zindagi ka sabse khoobsurat toofan khada tha!", "pause_after": 0.8}
+      ]
+    },
+    {
+      "id": "s02", "chapter": 1, "camera": "zoom_in_fast", "bgm": "piano",
+      "hud": {"badge": "STAIRCASE GLARE", "sub": "FIRST MEETING", "color": "blush"},
+      "lines": [
+        {"speaker": "narrator", "tts": "जैसे ही मैंने लिविंग रूम में कदम रखा, ऊपर सीढ़ियों पर कदमों की आवाज़ रुक गई।", "caption": "Jaise hi maine living room mein kadam rakha, upar seedhiyon par kadmon ki aawaaz ruk gayi.", "pause_after": 0.5},
+        {"speaker": "narrator", "tts": "सफेद यूनिफॉर्म, हल्का गुलाबी रिबन और बर्फ जैसी ठंडी आंखें—वह थी अनन्या मेहता। सेंट ज़ेवियर स्कूल की सबसे लोकप्रिय टॉपर और आइस क्वीन।", "caption": "Safed uniform, pink ribbon aur barf jaisi thandi aankhein—Ananya Mehta, school ki Ice Queen!", "sfx": "whoosh", "pause_after": 0.6},
+        {"speaker": "ananya", "tts": "रुको! तुम कौन हो? और बिना पूछे मेरे घर के अंदर क्या कर रहे हो? तुम्हारी उम्र क्या है?", "caption": "Ananya: \"Ruko! Tum kaun ho? Aur bina pooche mere ghar mein kya kar rahe ho?\"", "pause_after": 0.6},
+        {"speaker": "rohan", "tts": "रोहन। सतरह साल का हूं। और चोरी नहीं करने आया... अंकल मेहता ने ही मुझे यहां पढ़ने के लिए बुलाया था।", "caption": "Rohan: \"Rohan. 17 saal ka hoon. Chori nahi... Uncle Mehta ne hi padhne ke liye bulaya tha.\"", "pause_after": 0.8}
+      ]
+    },
+    {
+      "id": "s03", "chapter": 1, "camera": "pan_left", "bgm": "sweet",
+      "hud": {"badge": "BIG MISUNDERSTANDING", "sub": "ICED OUT", "color": "lavender"},
+      "lines": [
+        {"speaker": "narrator", "tts": "अनन्या की भौंहें सिकुड़ गईं। उसे लगा शायद उसके पिता ने किसी पुराने अमीर दोस्त के बिगड़े हुए बेटे को सिर पर बैठा लिया है।", "caption": "Ananya ko laga shayad maine papa ki sifarish se is ghar mein aane ka natak kiya hai!", "pause_after": 0.5},
+        {"speaker": "ananya", "tts": "सुनो नए मेहमान! इस घर में तीन नियम हैं—मेरी चीज़ों को छूना मत, मेरे आगे ज़्यादा बोलना मत, और स्कूल में यह मत दिखाना कि हम एक घर में रहते हैं।", "caption": "Ananya: \"School mein yeh mat dikhaana ki hum ek hi ghar mein rehte hain. Clear?\"", "pause_after": 0.6},
+        {"speaker": "rohan", "tts": "मंज़ूर है। बस एक चौथा नियम मेरी तरफ से भी जोड़ लो—अच्छी नींद के लिए रात को ज़्यादा शोर मत मचाना।", "caption": "Rohan: \"Manzoor hai. Bas ek chautha niyam—raat ko zyada shor mat machaana.\"", "pause_after": 0.6},
+        {"speaker": "narrator", "tts": "एक सेकंड के लिए अनन्या की बोलती बंद हो गई, और उसने मुंह फुलाकर गुस्से से ऊपर का रास्ता पकड़ लिया।", "caption": "Ek second ke liye Ananya chup ho gayi, aur munh fula kar upar chali gayi.", "pause_after": 0.8}
+      ]
+    },
+    {
+      "id": "s04", "chapter": 1, "camera": "pan_right", "bgm": "sweet",
+      "hud": {"badge": "AUNTY SUNITA", "sub": "WARM WELCOME", "color": "amber"},
+      "lines": [
+        {"speaker": "narrator", "tts": "तभी किचन से एक प्यार भरी हंसी गूंजी। हाथ में गरमा-गरम चाय का कप लिए आंटी सुनीता बाहर आईं।", "caption": "Tabhi kitchen se garma-garam chai lekar Aunty Sunita muskuraati hui bahar aayi.", "sfx": "chime", "pause_after": 0.5},
+        {"speaker": "aunty", "tts": "अरे रोहन बेटा! आ गया तू! अनन्या की बातों का बुरा मत मानना... ऊपर से बर्फ जैसी दिखती है, पर अंदर से बिल्कुल मोम है मेरी बेटी।", "caption": "Aunty: \"Ananya ki baaton ka bura mat maanna beta—upar se barf hai, andar se mom hai.\"", "pause_after": 0.6},
+        {"speaker": "rohan", "tts": "थैंक यू आंटी। बस थोड़ा वक्त लगेगा, बर्फ भी तो धूप देखकर ही पिघलती है ना।", "caption": "Rohan: \"Thank you Aunty. Barf bhi toh dhoop dekhkar hi pighalti hai na.\"", "pause_after": 0.6},
+        {"speaker": "narrator", "tts": "आंटी खिलखिलाकर हंस पड़ीं—और शायद उन्हें तभी समझ आ गया था कि इस साल उनके घर का मौसम बदलने वाला है।", "caption": "Aunty hans padi—unhein samajh aa gaya tha ki is saal ghar ka mausam badalne waala hai.", "pause_after": 0.8}
+      ]
+    },
+    {
+      "id": "s05", "chapter": 2, "camera": "zoom_in", "bgm": "sweet",
+      "hud": {"badge": "MORNING 07:30 AM", "sub": "BREAKFAST COLD WAR", "color": "amber"},
+      "lines": [
+        {"speaker": "narrator", "tts": "अगली सुबह नाश्ते की मेज़ पर बिल्कुल किसी युद्ध जैसी खामोशी थी। अनन्या चुपचाप टोस्ट खा रही थी, और मैं अपने नोट्स देख रहा था।", "caption": "Agli subah breakfast table par ajeeb si khamoshi thi—ek taraf ice queen, doosri taraf main.", "pause_after": 0.5},
+        {"speaker": "narrator", "tts": "अचानक मेरे कान के इयरफोन से अनन्या की सबसे अच्छी दोस्त काव्या की तेज़ आवाज़ निकली—जो असल में अनन्या से कॉल पर बात कर रही थी।", "caption": "Achanak phone speaker par Ananya ki best friend Kavya ki shocked aawaaz goonji!", "pause_after": 0.5},
+        {"speaker": "kavya", "tts": "क्या कहा?! तेरे घर में सतरह साल का नया लड़का शिफ्ट हो गया है?! हैंडसम है क्या? जल्दी फोटो भेज!", "caption": "Kavya: \"Kyaa?! Tere ghar mein 17 saal ka naya ladka rehne aaya hai? Handsome hai kya?!\"", "sfx": "chime", "pause_after": 0.6},
+        {"speaker": "narrator", "tts": "अनन्या ने झट से फोन कान से हटाकर गला खंकारा और मेरी तरफ घूरकर देखा—लेकिन तब तक उसके गाल हल्के गुलाबी हो चुके थे!", "caption": "Ananya ne turant phone hataaya aur ghoorkar dekha—par uske gaal halka gulabi ho chuke the!", "pause_after": 0.8}
+      ]
+    },
+    {
+      "id": "s06", "chapter": 2, "camera": "pan_left", "bgm": "sweet",
+      "hud": {"badge": "ST. XAVIER'S", "sub": "CLASS 12-A ENTRY", "color": "pink"},
+      "lines": [
+        {"speaker": "narrator", "tts": "सुबह साढ़े आठ बजे, सेंट ज़ेवियर स्कूल की क्लास बारहवीं-ए में टीचर ने मेरा नाम पुकारा।", "caption": "Subah 8:30 AM, Class 12-A mein teacher ne sabke saamne mera naam pukara.", "pause_after": 0.5},
+        {"speaker": "narrator", "tts": "पूरी क्लास में सिर्फ एक ही खाली सीट बची थी... और वो ठीक अनन्या मेहता के बगल वाली खिड़की के पास थी!", "caption": "Poori class mein bas ek hi khaali seat bachi thi—theek Ananya ke bagal mein!", "sfx": "whoosh", "pause_after": 0.6},
+        {"speaker": "ananya", "tts": "तुम यहां क्यों बैठ रहे हो? पूरी क्लास खाली है क्या?", "caption": "Ananya: \"Tum yahan kyun baith rahe ho? Kya koi aur jagah nahi mili?\"", "pause_after": 0.5},
+        {"speaker": "rohan", "tts": "किस्मत को दोष दो अनन्या जी। मुझे भी खिड़की वाली धूप पसंद है... और हां, तुम्हारी डिबेट वाली फाइल उल्टी रखी है।", "caption": "Rohan: \"Kismat ko dosh do Ananya ji. Aur haan, tumhari file ulti rakhi hai.\"", "pause_after": 0.8}
+      ]
+    },
+    {
+      "id": "s07", "chapter": 2, "camera": "zoom_out", "bgm": "sweet",
+      "hud": {"badge": "KAVYA'S RADAR", "sub": "HEARTS DETECTED", "color": "blush"},
+      "lines": [
+        {"speaker": "narrator", "tts": "अगली पंक्ति में बैठी काव्या ने जब दोनों की नोक-झोंक देखी, तो उसकी आंखें खुशी से चमक उठीं।", "caption": "Peeche baithi Kavya ne yeh nok-jhonk dekhi toh uski aankhein chamak uthi!", "pause_after": 0.5},
+        {"speaker": "kavya", "tts": "अरे बाप रे! तीन साल में किसी लड़के की हिम्मत नहीं हुई थी हमारी आइस क्वीन की सीट पर बैठने की... ये नया लड़का तो कमाल निकला!", "caption": "Kavya: \"3 saal mein pehli baar koi Ice Queen ke bagal mein baitha hai! Wow!\"", "sfx": "chime", "pause_after": 0.6},
+        {"speaker": "narrator", "tts": "लेकिन असली जादू तब हुआ जब मैथ्स सर ने सबसे मुश्किल सवाल बोर्ड पर लिखा, और मैंने चुपचाप सिर्फ दो लाइन में हल दिखा दिया।", "caption": "Jab Maths Sir ka mushkil sawaal maine 2 line mein solve kiya, tab Ananya chaunk gayi!", "pause_after": 0.6},
+        {"speaker": "narrator", "tts": "पहली बार अनन्या ने नफरत से नहीं... बल्कि हल्की सी हैरानी के साथ मेरी तरफ मुड़कर देखा था।", "caption": "Pehli baar Ananya ne gusse se nahi... balki hairani se meri taraf dekha.", "pause_after": 0.8}
+      ]
+    },
+    {
+      "id": "s08", "chapter": 3, "camera": "pan_right", "bgm": "rain",
+      "hud": {"badge": "04:10 PM", "sub": "MONSOON DOWNPOUR", "color": "blue"},
+      "lines": [
+        {"speaker": "narrator", "tts": "शाम चार बजे स्कूल छूटते ही, अचानक आसमान काले बादलों से भर गया और ज़ोरदार मूसलाधार बारिश शुरू हो गई।", "caption": "4:10 PM school chhoote hi, kaale baadal ghir aaye aur tez baarish shuru ho gayi!", "sfx": "rain_swell", "pause_after": 0.6},
+        {"speaker": "narrator", "tts": "बाकी सब छात्र घर चले गए। गेट के पास एक लकड़ी की बेंच पर, अनन्या चुपचाप सिर झुकाए बैठी थी—उसके ड्राइवर की गाड़ी रास्ते में खराब हो गई थी।", "caption": "Gate ki bench par Ananya akeli baithi thi—driver ki car raaste mein kharaab ho gayi thi.", "pause_after": 0.6},
+        {"speaker": "narrator", "tts": "वह अपनी ज़िद के कारण भीग रही थी, लेकिन किसी से मदद मांगने के लिए तैयार नहीं थी।", "caption": "Woh apni zid mein bheeg rahi thi, par kisi se madad nahi maang rahi thi.", "pause_after": 0.6},
+        {"speaker": "narrator", "tts": "तभी उसके सिर पर पड़ती बारिश की बूंदें अचानक थम गईं।", "caption": "Tabhi uske sir par padti baarish ki boondein achanak ruk gayi...", "sfx": "chime", "pause_after": 0.8}
+      ]
+    },
+    {
+      "id": "s09", "chapter": 3, "camera": "zoom_in", "bgm": "rain",
+      "hud": {"badge": "ONE UMBRELLA", "sub": "MELTING THE ICE", "color": "blue"},
+      "lines": [
+        {"speaker": "narrator", "tts": "अनन्या ने चौंककर ऊपर देखा—मैं एक गहरी नीली छतरी उसके ऊपर ताने खड़ा था। मेरा अपना बायां कंधा पूरी तरह भीग चुका था।", "caption": "Main ek neeli chhatri uske upar taane khada tha—mera apna kandha poora bheeg chuka tha.", "pause_after": 0.6},
+        {"speaker": "ananya", "tts": "तुम... तुम यहां क्यों रुके हो? घर चले जाते! तुम्हारी पूरी शर्ट भीग गई है!", "caption": "Ananya: \"Tum kyun ruke? Tumhari poori shirt bheeg gayi hai!\"", "pause_after": 0.6},
+        {"speaker": "rohan", "tts": "मैं भीग गया तो कल सूख जाऊंगा। पर अगर तुम बीमार पड़ीं, तो आंटी मुझे फिर से चाय नहीं पिलाएंगी। चलो, घर चलें।", "caption": "Rohan: \"Main bheeg gaya toh sukh jaaunga... par agar tum bimaar padi toh Aunty mujhe daantegi!\"", "pause_after": 0.7},
+        {"speaker": "narrator", "tts": "उस बारिश के शोर में भी, मुझे साफ महसूस हुआ कि पहली बार अनन्या ने छतरी की डंडी के नीचे चुपचाप थोड़ा सा करीब कदम बढ़ाया था।", "caption": "Barish ke shor mein bhi, pehli baar Ananya mere thoda aur kareeb chal rahi thi.", "pause_after": 0.8}
+      ]
+    },
+    {
+      "id": "s10", "chapter": 3, "camera": "zoom_out", "bgm": "rain",
+      "hud": {"badge": "SILENT WARMTH", "sub": "HEARTBEAT +1", "color": "pink"},
+      "lines": [
+        {"speaker": "narrator", "tts": "आधे रास्ते में जब तेज़ हवा चली, तो अनन्या के ठंडे हाथ कांपने लगे।", "caption": "Aadhe raaste mein thandi hawa chali aur Ananya ke haath kaanpne lage.", "pause_after": 0.5},
+        {"speaker": "narrator", "tts": "मैंने बिना कुछ कहे अपनी जेब से एक साफ, सूखा रुमाल निकाला और धीरे से उसके हाथ में रख दिया।", "caption": "Maine bina kuch kahe apna sookha rumaal uske haath mein rakh diya.", "sfx": "heartbeat", "pause_after": 0.6},
+        {"speaker": "ananya", "tts": "रोहन... पहले दिन मैंने जो कुछ कहा था, उसके लिए... माफ़ करना। मैंने बिना जाने तुम पर शक किया था।", "caption": "Ananya: \"Rohan... pehle din jo maine kaha, uske liye sorry. Maine bina jaane shak kiya tha.\"", "pause_after": 0.7},
+        {"speaker": "rohan", "tts": "बर्फ टूटने में थोड़ी आवाज़ होती है अनन्या... कोई बात नहीं। अब से दोस्त?", "caption": "Rohan: \"Barf tootne mein awaaz hoti hai Ananya... ab se dost?\"", "pause_after": 0.6},
+        {"speaker": "narrator", "tts": "उसने हल्की सी गर्दन हिलाई, और उस धुंधली शाम में मैंने दुनिया की सबसे खूबसूरत, शर्मीली मुस्कान देखी।", "caption": "Usne sar hilaaya—aur maine duniya ki sabse khoobsurat muskaan dekhi.", "pause_after": 0.8}
+      ]
+    },
+    {
+      "id": "s11", "chapter": 3, "camera": "pan_left", "bgm": "sweet",
+      "hud": {"badge": "HOT CHAI", "sub": "LATE EVENING", "color": "amber"},
+      "lines": [
+        {"speaker": "narrator", "tts": "घर पहुंचते ही आंटी ने दो गर्म अदरक वाली चाय के कप पकड़ा दिए, और मुझे देखकर शरारत से आंख दबाई।", "caption": "Ghar pahunchte hi Aunty ne adrak chai di—aur shararat se muskura di!", "pause_after": 0.5},
+        {"speaker": "aunty", "tts": "अरे वाह! एक ही छतरी में दो लोग वापस आए? आज तो छत से बारिश नहीं, फूल बरसने चाहिए!", "caption": "Aunty: \"Ek hi chhatri mein do log? Aaj toh phool barasne chahiye!\"", "pause_after": 0.6},
+        {"speaker": "ananya", "tts": "मम्मी! ऐसा कुछ नहीं है! मेरी छतरी बस... बस घर पर छूट गई थी!", "caption": "Ananya: \"Mummy! Aisa kuch nahi hai!\"", "pause_after": 0.6},
+        {"speaker": "narrator", "tts": "वह हड़बड़ाकर सीढ़ियां चढ़ गई, पर ऊपर जाते-जाते वह एक बार मुड़कर मेरी तरफ देखकर फिर से मुस्कुरा गई।", "caption": "Woh haddbada kar upar bhaagi—par ek baar mudkar phir muskura gayi.", "pause_after": 0.8}
+      ]
+    },
+    {
+      "id": "s12", "chapter": 4, "camera": "zoom_in", "bgm": "piano",
+      "hud": {"badge": "NEXT WEEK", "sub": "CLASSROOM GLANCES", "color": "pink"},
+      "lines": [
+        {"speaker": "narrator", "tts": "उस बारिश के दिन के बाद, हमारे बीच का सारा फासला धीरे-धीरे पिघलने लगा।", "caption": "Us baarish ke baad, hamare beech ka saara faasla dheere-dheere khatam hone laga.", "pause_after": 0.5},
+        {"speaker": "narrator", "tts": "अब क्लास में जब भी मैं नोटबुक पर झुकता, मुझे पता होता था कि सामने बैठी अनन्या चुपके से पीछे मुड़कर मुझे देख रही है।", "caption": "Class mein jab bhi main likhta, Ananya chupke se peeche mudkar mujhe dekhti thi!", "sfx": "chime", "pause_after": 0.6},
+        {"speaker": "kavya", "tts": "ओहो! तेरी नजरें तो किताब पर कम और रोहन पर ज़्यादा टिकी हैं! बोल ना, ये नई कहानी का नाम क्या है?", "caption": "Kavya: \"Oho! Teri nazrein kitaab par kam, Rohan par zyada hain! Bata na kya chal raha hai?\"", "pause_after": 0.6},
+        {"speaker": "narrator", "tts": "अनन्या ने शर्माकर काव्या को चुप कराया—लेकिन उसके चेहरे के आस-पास मानो अदृश्य गुलाबी दिल तैर रहे थे!", "caption": "Ananya sharma gayi—maano charon taraf gulabi dil tair rahe hon!", "pause_after": 0.8}
+      ]
+    },
+    {
+      "id": "s13", "chapter": 4, "camera": "pan_right", "bgm": "piano",
+      "hud": {"badge": "MIDNIGHT DESK", "sub": "SAVED DEBATE NOTES", "color": "lavender"},
+      "lines": [
+        {"speaker": "narrator", "tts": "इंटर-स्कूल डिबेट से एक रात पहले, गलती से चाय गिरने के कारण अनन्या के सारे ज़रूरी नोट्स खराब हो गए थे।", "caption": "Debate se ek raat pehle, chai girne se Ananya ke saare notes kharaab ho gaye.", "pause_after": 0.5},
+        {"speaker": "narrator", "tts": "वह रोती हुई अपने कमरे में सो गई। लेकिन मैंने रात के तीन बजे तक जागकर, उसकी पूरी फाइल दोबारा सुंदर लिखावट में तैयार कर दी।", "caption": "Maine raat 3:00 AM tak jaagkar uski poori file dubara likh di.", "pause_after": 0.6},
+        {"speaker": "narrator", "tts": "आखिरी पन्ने पर मैंने बस एक छोटी सी लाइन लिखी—ऑल द बेस्ट, आइस क्वीन।", "caption": "Aakhiri panne par bas ek chhoti line likhi: \"All the best, Ice Queen.\"", "sfx": "chime", "pause_after": 0.7},
+        {"speaker": "narrator", "tts": "सुबह जब अनन्या ने वह फाइल देखी, तो उसकी आंखों में पहली बार खुशी और प्यार के आंसू छलक आए।", "caption": "Subah file dekhkar Ananya ki aankhon mein khushi ke aansu aa gaye.", "pause_after": 0.8}
+      ]
+    },
+    {
+      "id": "s14", "chapter": 4, "camera": "zoom_out", "bgm": "sweet",
+      "hud": {"badge": "1ST PRIZE", "sub": "TEAM VICTORY", "color": "amber"},
+      "lines": [
+        {"speaker": "narrator", "tts": "डिबेट कॉम्पिटिशन में अनन्या ने पहला इनाम जीता। पूरा ऑडिटोरियम तालियों से गूंज उठा।", "caption": "Debate mein Ananya FIRST aayi! Poora hall taaliyon se goonj utha.", "pause_after": 0.5},
+        {"speaker": "narrator", "tts": "स्टेज पर जब उससे पूछा गया कि उसकी प्रेरणा कौन है, तो उसने ट्रॉफी ऊपर उठाई और सीधे पीछे बैठी मेरी आंखों में देखा।", "caption": "Stage par usne trophy uthaayi aur seedha meri aankhon mein dekhkar kaha—", "pause_after": 0.6},
+        {"speaker": "ananya", "tts": "यह जीत उस इंसान की है... जो रात तीन बजे तक मेरे लिए जागा और कभी अपने नाम का शोर नहीं मचाया।", "caption": "Ananya: \"Yeh jeet uski hai jo mere liye raat 3 baje tak jaaga.\"", "sfx": "chime", "pause_after": 0.7},
+        {"speaker": "narrator", "tts": "पूरी क्लास ने सीटियां बजाईं, और मेरे दिल की धड़कन पहली बार सौ से ऊपर भाग निकली!", "caption": "Poori class chillaane lagi—aur mere dil ki dhadkan tez ho gayi!", "pause_after": 0.8}
+      ]
+    },
+    {
+      "id": "s15", "chapter": 5, "camera": "pan_left", "bgm": "piano",
+      "hud": {"badge": "GOLDEN EVENING", "sub": "WALKING HOME", "color": "amber"},
+      "lines": [
+        {"speaker": "narrator", "tts": "शाम की सुनहरी रोशनी में, हम दोनों बैग लटकाए सड़क के किनारे पैदल घर लौट रहे थे। हवा में हल्की ठंडक और फूलों की खुशबू थी।", "caption": "Sunahri shaam mein hum dono paidal ghar laut rahe the—hawa mein khushboo thi.", "pause_after": 0.6},
+        {"speaker": "narrator", "tts": "हम बिना झगड़े एक-दूसरे की बचपन की बातें सुन रहे थे, और हर छोटी बात पर अनन्या खिलखिला रही थी।", "caption": "Hum dono bachpan ki baatein share kar rahe the aur Ananya hans rahi thi.", "pause_after": 0.5},
+        {"speaker": "narrator", "tts": "लेकिन तभी मेरा फोन ज़ोर से बजा—स्क्रीन पर आंटी सुनीता का नाम चमक रहा था।", "caption": "Tabhi mera phone baja—screen par Aunty Sunita ka call tha.", "sfx": "heartbeat", "pause_after": 0.6},
+        {"speaker": "aunty", "tts": "रोहन! बधाई हो बेटा! तुम्हारी दिल्ली म्यूज़िक और साइंस स्कॉलरशिप मंजूर हो गई है... अगले महीने तुम्हें दिल्ली जाना होगा!", "caption": "Aunty: \"Badhaai ho beta! Tumhari Delhi scholarship pakki ho gayi—agle mahine jaana hoga!\"", "pause_after": 0.8}
+      ]
+    },
+    {
+      "id": "s16", "chapter": 5, "camera": "zoom_in", "bgm": "rain",
+      "hud": {"badge": "SUDDEN SILENCE", "sub": "DELHI NEXT MONTH", "color": "lavender"},
+      "lines": [
+        {"speaker": "narrator", "tts": "जैसे ही मैंने फोन रखा, मेरे बगल में चलती हुई अनन्या के कदम अचानक वहीं रुक गए।", "caption": "Phone rakhte hi mere bagal mein chalti Ananya ke kadam wahin ruk gaye.", "pause_after": 0.5},
+        {"speaker": "narrator", "tts": "शाम के सुनहरे आसमान के नीचे, उसकी मुस्कान एकदम शांत हो गई और आवाज हल्की सी कांप गई।", "caption": "Uski muskaan shaant ho gayi aur aawaaz halki si kaanp gayi.", "pause_after": 0.6},
+        {"speaker": "ananya", "tts": "अगले महीने... दिल्ली? तो... तो तुम यहां का घर और स्कूल छोड़कर हमेशा के लिए चले जाओगे?", "caption": "Ananya: \"Agle mahine Delhi? Toh tum mujhe... matlab yeh school chhodkar chale jaaoge?\"", "pause_after": 0.7},
+        {"speaker": "rohan", "tts": "मैं भी नहीं जाना चाहता अनन्या... पर यह मौका मेरे पापा का आखिरी सपना था।", "caption": "Rohan: \"Main bhi nahi jaana chahta Ananya... par yeh papa ka aakhiri sapna tha.\"", "pause_after": 0.8}
+      ]
+    },
+    {
+      "id": "s17", "chapter": 5, "camera": "zoom_in_fast", "bgm": "sweet",
+      "hud": {"badge": "RED EARS!", "sub": "BLUSHING CONFESSION HINT", "color": "pink"},
+      "lines": [
+        {"speaker": "narrator", "tts": "सड़क की स्ट्रीटलाइट्स अभी-अभी जली थीं। उसकी हल्की पीली रोशनी में मैंने एक अद्भुत नज़ारा देखा।", "caption": "Streetlights jalte hi, maine ek khoobsurat nazaara dekha!", "pause_after": 0.5},
+        {"speaker": "narrator", "tts": "अनन्या ने गुस्से में दूसरी तरफ मुंह फेर लिया था—पर उसके दोनों कान शर्म और जज़्बातों से एकदम सुर्ख लाल चमक रहे थे!", "caption": "Ananya ne munh pher liya—par uske dono kaan sharm se LAAL chamak rahe the!", "sfx": "chime", "pause_after": 0.7},
+        {"speaker": "ananya", "tts": "ठीक है... जाओ! मुझे कोई फर्क नहीं पड़ता। बस... बस इतनी जल्दी मेरे पीछे-पीछे चलना बंद मत करना।", "caption": "Ananya: \"Theek hai jaao! Bas... itni jaldi mera saath chhodna mat.\"", "pause_after": 0.7},
+        {"speaker": "narrator", "tts": "यह कहते हुए वह तेज़ कदमों से आगे बढ़ गई—और मेरे चेहरे पर उस पूरी शाम की सबसे प्यारी मुस्कान आ गई।", "caption": "Mere chehre par us poori shaam ki sabse pyaari muskaan aa gayi.", "pause_after": 0.8}
+      ]
+    },
+    {
+      "id": "s18", "chapter": 5, "camera": "pan_right", "bgm": "piano",
+      "hud": {"badge": "TWILIGHT ROOFTOP", "sub": "FAIRY LIGHTS & PETALS", "color": "pink"},
+      "lines": [
+        {"speaker": "narrator", "tts": "उस रात घर की छत पर ठंडी हवा और छोटी पीली लाइट्स की लड़ियां झिलमिला रही थीं।", "caption": "Us raat chhat par fairy lights aur thandi hawa jhilmila rahi thi.", "pause_after": 0.5},
+        {"speaker": "narrator", "tts": "मैं अपना पुराना गिटार लेकर किनारे बैठा था और धीरे-धीरे एक मीठी धुन बजा रहा था—वही धुन जो मुझे बारिश के दिन सूझी थी।", "caption": "Main apna guitar lekar wahi dhun baja raha tha jo baarish ke din yaad aayi thi.", "pause_after": 0.6},
+        {"speaker": "narrator", "tts": "पीछे हल्की आहट हुई। दो गर्म कॉफी के मग लेकर अनन्या छत के दरवाज़े पर खड़ी थी—इस बार उसके चेहरे पर कोई गुस्सा नहीं था।", "caption": "Do garam coffee mug lekar Ananya darwaaze par khadi thi—bina kisi gusse ke.", "sfx": "chime", "pause_after": 0.7},
+        {"speaker": "ananya", "tts": "क्या मैं भी बैठ सकती हूं? अब तो चौथा नियम तोड़ने पर कोई एतराज़ नहीं होगा ना?", "caption": "Ananya: \"Kya main bhi baith sakti hoon? Ab toh chautha niyam nahi todungi na?\"", "pause_after": 0.8}
+      ]
+    },
+    {
+      "id": "s19", "chapter": 6, "camera": "zoom_in", "bgm": "piano",
+      "hud": {"badge": "THE PROMISE", "sub": "UNDER THE STARS", "color": "blush"},
+      "lines": [
+        {"speaker": "narrator", "tts": "वह मेरे बगल में बैठ गई। हवा के एक हल्के झोंके ने पेड़ से कुछ गुलाबी फूलों की पंखुड़ियां हमारे बीच उड़ा दीं।", "caption": "Hawa ne kuch gulabi pankhudiyan hamare beech udaa di.", "pause_after": 0.6},
+        {"speaker": "ananya", "tts": "रोहन... सच बताऊं? पहले दिन तुम मुझे बिल्कुल पसंद नहीं आए थे। पर अब... अब अगर तुम दिल्ली चले गए, तो मेरी कॉफी कौन बनाएगा? मेरे नोट्स कौन बचाएगा?", "caption": "Ananya: \"Pehle din tum bilkul pasand nahi the. Par ab... mere notes kaun bachayega?\"", "pause_after": 0.7},
+        {"speaker": "rohan", "tts": "अगर मैं एक वादा करूं कि हर शनिवार देहरादून की पहली ट्रेन से वापस आऊंगा... तो क्या तुम स्टेशन पर मेरा इंतज़ार करोगी?", "caption": "Rohan: \"Har Shanivaar pehli train se wapas aaunga... kya tum intezaar karogi?\"", "sfx": "heartbeat", "pause_after": 0.8},
+        {"speaker": "ananya", "tts": "सिर्फ इंतज़ार ही नहीं... इस बार छतरी मैं लेकर आऊंगी।", "caption": "Ananya: \"Sirf intezaar nahi... is baar chhatri MAIN lekar aaungi!\"", "sfx": "chime", "pause_after": 0.8}
+      ]
+    },
+    {
+      "id": "s20", "chapter": 6, "camera": "zoom_in_fast", "bgm": "sweet",
+      "hud": {"badge": "EPISODE 1 FINALE", "sub": "PART 2 COMING SOON", "color": "pink"},
+      "lines": [
+        {"speaker": "narrator", "tts": "सर्दियों की वह रात, गर्म कॉफी के दो कप, और एक छतरी से शुरू हुई यह कहानी—शायद अब सिर्फ दोस्ती से बहुत आगे निकल चुकी थी।", "caption": "Ek chhatri se shuru hui yeh kahaani... ab dosti se bahut aage nikal chuki thi.", "pause_after": 0.6},
+        {"speaker": "narrator", "tts": "लेकिन दिल्ली में एक नई, मुश्किल परीक्षा और अनन्या के अतीत का एक बड़ा राज़ अभी खुलना बाकी है!", "caption": "Par Delhi mein ek nayi pariksha aur Ananya ke ateet ka ek raaz abhi baaki hai!", "pause_after": 0.6},
+        {"speaker": "narrator", "tts": "क्या लॉन्ग-डिस्टेंस की इस दूरी के बावजूद इनका प्यार जीत पाएगा? पार्ट दो देखने के लिए कमेंट में लिखिए—हार्ट—और इस प्यार भरी कहानी को लाइक और सब्सक्राइब जरूर कीजिए!", "caption": "PART 2 (Delhi Reunion!) ke liye comment mein likho 'HEART' aur Subscribe karo!", "sfx": "chime", "pause_after": 1.3}
+      ]
+    }
+  ]
+}
